@@ -31,7 +31,7 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-  <img width="720" alt="My setup" src="https://github.com/user-attachments/assets/d81fe0cd-b966-41fc-a478-54202bc70ec2" />
+<img width="1600" height="1192" alt="foto-completa" src="https://github.com/user-attachments/assets/cd8c4871-4781-4fab-acd7-4bbbab80096c" />
 </p>
 
 I'm studying Computer Engineering at ESIME Culhuacán (IPN) and working toward a career in data analysis.
