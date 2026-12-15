@@ -31,10 +31,10 @@
 <h2 align="center">About Me</h2>
 
 <p align="center">
-<img width="1600" height="1192" alt="foto-completa" src="https://github.com/user-attachments/assets/cd8c4871-4781-4fab-acd7-4bbbab80096c" />
+  <img width="720" alt="My setup" src="https://github.com/user-attachments/assets/d81fe0cd-b966-41fc-a478-54202bc70ec2" />
 </p>
 
-I'm studying Computer Engineering at ESIME Culhuacán (IPN) and working toward a career in data analysis.
+I recently finished my Computer Engineering degree at ESIME Culhuacán (IPN), and I'm now focused on starting a career in data analysis.
 
 I've programmed in C++, C#, Java, Kotlin and Vue, and that background helps a lot when working with data: writing queries, understanding how the data is structured, and automating the repetitive parts. Day to day I mostly use Python (Pandas) and SQL, and Excel or Power BI when the results need to be presented.
 
