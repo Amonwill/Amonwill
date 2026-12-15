@@ -34,13 +34,13 @@
   <img width="720" alt="My setup" src="https://github.com/user-attachments/assets/d81fe0cd-b966-41fc-a478-54202bc70ec2" />
 </p>
 
-I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to becoming a **Data Analyst**. I combine a solid programming foundation with a genuine curiosity for turning raw data into decisions teams can actually act on.
+I'm studying Computer Engineering at ESIME Culhuacán (IPN) and working toward a career in data analysis.
 
-- 📊 **Certified:** IBM SkillsBuild **Data Analytics Certificate** and **AWS Cloud Practitioner Essentials**, plus 19 courses in data, AI and software development.
-- 🎯 **Now:** working on IBM SkillsBuild's **Artificial Intelligence**, **Business Analyst** and **Cybersecurity** certificates, plus the **Software Engineering for Web Developers** pathway.
-- 🐍 **Daily tools:** Python (Pandas) and SQL, plus Excel and Power BI for reports and dashboards.
-- 🛠️ **Edge:** experience with C++, C#, Java, Kotlin and Vue means I understand data structures, query optimization and automation.
-- 🖥️ **Fun fact:** extreme hardware enthusiast. Building high-performance rigs is my favorite hobby.
+I've programmed in C++, C#, Java, Kotlin and Vue, and that background helps a lot when working with data: writing queries, understanding how the data is structured, and automating the repetitive parts. Day to day I mostly use Python (Pandas) and SQL, and Excel or Power BI when the results need to be presented.
+
+This year I finished IBM SkillsBuild's Data Analytics certificate and AWS Cloud Practitioner Essentials. Right now I'm working through IBM's Artificial Intelligence, Business Analyst and Cybersecurity certificates, plus their Software Engineering for Web Developers pathway.
+
+Outside of that, I spend a lot of time on PC hardware. Building computers is probably my favorite hobby.
 
 <br>
 
