@@ -6,8 +6,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:e11d48,100:f97316&text=William%20Cruz%20Hern%C3%A1ndez&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2563eb,100:0d9668&text=William%20Cruz%20Hern%C3%A1ndez&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="William Cruz Hernández — Data Analyst · Web Developer">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:e11d48%2C100:f97316&text=William%20Cruz%20Hern%C3%A1ndez&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2563eb%2C100:0d9668&text=William%20Cruz%20Hern%C3%A1ndez&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="William Cruz Hernández — Data Analyst · Web Developer">
 </picture>
 </p>
 
@@ -84,8 +84,8 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 </td>
 <td align="center" width="50%"><b>🗄️ Databases</b><br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,firebase,mysql&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=postgres,firebase,mysql&theme=light&perline=10" alt="PostgreSQL, Firebase, MySQL">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cfirebase%2Cmysql&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=postgres%2Cfirebase%2Cmysql&theme=light&perline=10" alt="PostgreSQL, Firebase, MySQL">
 </picture><br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL%20Server-f97316?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAzYy00LjQgMC04IDEuMy04IDN2MTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y2YzAtMS43LTMuNi0zLTgtM3ptMCAyYzMuOSAwIDYgMS4xIDYgMXMtMi4xIDEuNS02IDEuNVM2IDYuNiA2IDZzMi4xLTEgNi0xem02IDEzYzAgLjUtMi4xIDEuNS02IDEuNVM2IDE4LjUgNiAxOHYtMi4zYzEuNS44IDMuNyAxLjMgNiAxLjNzNC41LS41IDYtMS4zVjE4em0wLTVjMCAuNS0yLjEgMS41LTYgMS41UzYgMTMuNSA2IDEzdi0yLjNjMS41LjggMy43IDEuMyA2IDEuM3M0LjUtLjUgNi0xLjNWMTN6Ii8%2BPC9zdmc%2B">
@@ -96,22 +96,22 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 <tr>
 <td align="center"><b>💻 Languages</b><br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,cpp,cs,java,kotlin,php,js&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=py,cpp,cs,java,kotlin,php,js&theme=light&perline=10" alt="Python, C++, C#, Java, Kotlin, PHP, JavaScript">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Ccs%2Cjava%2Ckotlin%2Cphp%2Cjs&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=py%2Ccpp%2Ccs%2Cjava%2Ckotlin%2Cphp%2Cjs&theme=light&perline=10" alt="Python, C++, C#, Java, Kotlin, PHP, JavaScript">
 </picture>
 </td>
 <td align="center"><b>🧩 Frameworks</b><br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,laravel,flutter,dotnet,astro&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=vue,laravel,flutter,dotnet,astro&theme=light&perline=10" alt="Vue, Laravel, Flutter, .NET, Astro">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Claravel%2Cflutter%2Cdotnet%2Castro&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=vue%2Claravel%2Cflutter%2Cdotnet%2Castro&theme=light&perline=10" alt="Vue, Laravel, Flutter, .NET, Astro">
 </picture>
 </td>
 </tr>
 <tr>
 <td align="center" colspan="2"><b>🔧 Tools</b><br><br>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,aws&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,aws&theme=light&perline=10" alt="Git, GitHub, VS Code, Android Studio, AWS">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Candroidstudio%2Caws&theme=dark&perline=10">
+  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Candroidstudio%2Caws&theme=light&perline=10" alt="Git, GitHub, VS Code, Android Studio, AWS">
 </picture>
 </td>
 </tr>
@@ -122,48 +122,15 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 <p align="center"><sub><b>─── WORK ───</b></sub></p>
 <h2 align="center">Featured Projects</h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Amonwill/irrigation-app">🌱 Smart Irrigation</a></h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/MOBILE%20APP-e11d48?style=flat-square">
-  <img src="https://img.shields.io/badge/MOBILE%20APP-2563eb?style=flat-square" alt="MOBILE APP">
-</picture>
-<p>Plant disease detection with TensorFlow Lite and a sensor-based irrigation system: Jetpack Compose app connected to an ESP32 (C++).</p>
-<p><sub>Kotlin · Jetpack Compose · TensorFlow Lite · ESP32</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Amonwill/Sistema_Distribuido_Tienda">🏪 Distributed Store System</a></h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/DISTRIBUTED%20SYSTEMS-e11d48?style=flat-square">
-  <img src="https://img.shields.io/badge/DISTRIBUTED%20SYSTEMS-2563eb?style=flat-square" alt="DISTRIBUTED SYSTEMS">
-</picture>
-<p>Distributed system to manage a store's operations across multiple nodes.</p>
-<p><sub>Java</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Amonwill/Tienda">📦 Sales &amp; Inventory Manager</a></h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/WEB-e11d48?style=flat-square">
-  <img src="https://img.shields.io/badge/WEB-2563eb?style=flat-square" alt="WEB">
-</picture>
-<p>Sales and inventory management web app for a retail store.</p>
-<p><sub>Vue</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Amonwill/Tienda_Query">🗃️ Store Database Design</a></h3>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/DATABASE-e11d48?style=flat-square">
-  <img src="https://img.shields.io/badge/DATABASE-2563eb?style=flat-square" alt="DATABASE">
-</picture>
-<p>Complete SQL Server schema for inventory, sales and payroll.</p>
-<p><sub>SQL Server · T-SQL</sub></p>
-</td>
-</tr>
-</table>
+<!-- Tarjetas de proyecto: imágenes SVG en assets/projects/ (versión clara y oscura). -->
+<p align="center">
+<a href="https://github.com/Amonwill/irrigation-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/smart-irrigation-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/smart-irrigation-light.svg" alt="Smart Irrigation: Detects plant diseases with TensorFlow Lite and automates irrigation from sensor data, with an Android app talking to an ESP32." width="49%"></picture></a>
+<a href="https://github.com/Amonwill/Sistema_Distribuido_Tienda"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/distributed-store-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/distributed-store-light.svg" alt="Distributed Store: Distributed system that manages a store's operations across multiple networked nodes." width="49%"></picture></a>
+</p>
+<p align="center">
+<a href="https://github.com/Amonwill/Tienda"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/sales-inventory-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/sales-inventory-light.svg" alt="Sales & Inventory: Web app to manage sales and inventory for a retail store, from product catalog to stock levels." width="49%"></picture></a>
+<a href="https://github.com/Amonwill/Tienda_Query"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/store-database-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/store-database-light.svg" alt="Store Database: Complete SQL Server schema for a store: inventory, sales and payroll, with relationships and constraints." width="49%"></picture></a>
+</p>
 
 <p align="center">
   <a href="https://amonwillportafolio.netlify.app"><picture>
@@ -198,7 +165,7 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:f97316,100:e11d48">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0d9668,100:2563eb" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:f97316%2C100:e11d48">
+  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:0d9668%2C100:2563eb" alt="">
 </picture>
 </p>

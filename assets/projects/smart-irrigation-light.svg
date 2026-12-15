@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="250" viewBox="0 0 500 250" role="img" aria-label="Smart Irrigation: Detects plant diseases with TensorFlow Lite and automates irrigation from sensor data, with an Android app talking to an ESP32.">
+  <title>Smart Irrigation</title>
+  <defs>
+    <linearGradient id="g0lb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0d9668"/></linearGradient>
+    <linearGradient id="g0lbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4f4"/></linearGradient>
+    <radialGradient id="g0lglow" cx="0.12" cy="0.1" r="0.9"><stop offset="0" stop-color="#2563eb" stop-opacity="0.22"/><stop offset="0.6" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+    <filter id="g0lsoft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .title { font-size: 21px; font-weight: 800; fill: #0d9668; }
+    .desc { font-size: 14px; fill: #3c5464; }
+    .chip { font-size: 11px; font-weight: 700; fill: #2563eb; letter-spacing: .2px; }
+    .tag { font-size: 10.5px; font-weight: 800; fill: #ffffff; letter-spacing: .8px; }
+    .cta { font-size: 12px; font-weight: 700; fill: #2563eb; }
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: .8 } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <!-- brillo exterior -->
+  <rect class="pulse" x="8" y="8" width="484" height="234" rx="20" fill="none" stroke="url(#g0lb)" stroke-width="6" filter="url(#g0lsoft)"/>
+  <!-- tarjeta -->
+  <rect x="6" y="6" width="488" height="238" rx="18" fill="url(#g0lbg)" stroke="url(#g0lb)" stroke-width="1.5"/>
+  <rect x="6" y="6" width="488" height="238" rx="18" fill="url(#g0lglow)"/>
+  <!-- ícono -->
+  <rect x="28" y="28" width="48" height="48" rx="13" fill="url(#g0lb)"/>
+  <g transform="translate(40,40)" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-9"/><path d="M12 12c0-4 3-7 8-7 0 5-3 7-8 7z"/><path d="M12 14c0-3-2.5-5.5-7-5.5 0 4 2.5 5.5 7 5.5z"/><path d="M7 21h10"/></g>
+  <!-- título y tipo -->
+  <text x="90" y="50" class="title">Smart Irrigation</text>
+  <rect x="90" y="59" width="95.8" height="20" rx="10" fill="url(#g0lb)"/>
+  <text x="137.9" y="73" text-anchor="middle" class="tag">MOBILE APP</text>
+  <!-- descripción -->
+  <text y="112" class="desc"><tspan x="28" dy="0">Detects plant diseases with TensorFlow Lite and automates</tspan><tspan x="28" dy="21">irrigation from sensor data, with an Android app talking to an</tspan><tspan x="28" dy="21">ESP32.</tspan></text>
+  <!-- tecnologías -->
+  <g transform="translate(28.0,196)"><rect width="58.5" height="26" rx="13" fill="rgba(37,99,235,0.08)" stroke="rgba(37,99,235,0.30)"/><text x="29.3" y="17" text-anchor="middle" class="chip">Kotlin</text></g><g transform="translate(94.5,196)"><rect width="78.5" height="26" rx="13" fill="rgba(37,99,235,0.08)" stroke="rgba(37,99,235,0.30)"/><text x="39.3" y="17" text-anchor="middle" class="chip">Compose</text></g><g transform="translate(181.1,196)"><rect width="64.3" height="26" rx="13" fill="rgba(37,99,235,0.08)" stroke="rgba(37,99,235,0.30)"/><text x="32.2" y="17" text-anchor="middle" class="chip">TF Lite</text></g><g transform="translate(253.4,196)"><rect width="60.8" height="26" rx="13" fill="rgba(37,99,235,0.08)" stroke="rgba(37,99,235,0.30)"/><text x="30.4" y="17" text-anchor="middle" class="chip">ESP32</text></g>
+  <text x="472" y="214" text-anchor="end" class="cta">View repo →</text>
+</svg>
