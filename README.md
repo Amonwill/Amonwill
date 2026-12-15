@@ -36,8 +36,8 @@
 
 I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to becoming a **Data Analyst**. I combine a solid programming foundation with a genuine curiosity for turning raw data into decisions teams can actually act on.
 
-- 📊 **Now:** completing IBM SkillsBuild's **Data Analytics & AI** track and the **AWS Cloud Practitioner Essentials** certification.
-- 🎯 **Next:** the **Google Data Analytics Certificate**.
+- 📊 **Certified:** IBM SkillsBuild **Data Analytics Certificate** and **AWS Cloud Practitioner Essentials**, plus 19 courses in data, AI and software development.
+- 🎯 **Now:** working on IBM SkillsBuild's **Artificial Intelligence**, **Business Analyst** and **Cybersecurity** certificates, plus the **Software Engineering for Web Developers** pathway.
 - 🐍 **Daily tools:** Python (Pandas) and SQL, plus Excel and Power BI for reports and dashboards.
 - 🛠️ **Edge:** experience with C++, C#, Java, Kotlin and Vue means I understand data structures, query optimization and automation.
 - 🖥️ **Fun fact:** extreme hardware enthusiast. Building high-performance rigs is my favorite hobby.
@@ -76,7 +76,7 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 <h2 align="center">Certifications</h2>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-light.svg" alt="Certifications: IBM SkillsBuild, 10 badges earned (Data Analytics, Data Visualization, Statistics, AI Fundamentals, Essential Skills); AWS Cloud Practitioner Essentials, in progress; Google Data Analytics Professional Certificate, up next" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-light.svg" alt="Certifications: IBM SkillsBuild Data Analytics Certificate, AWS Cloud Practitioner Essentials, and 19 courses from IBM SkillsBuild and Udemy. In progress: IBM SkillsBuild AI, Business Analyst and Cybersecurity certificates, and Software Engineering for Web Developers" width="100%"></picture>
 </p>
 
 <br>
