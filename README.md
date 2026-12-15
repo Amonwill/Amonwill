@@ -19,22 +19,10 @@
 </p>
 
 <p align="center">
-<a href="https://amonwillportafolio.netlify.app" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-e11d48?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img src="https://img.shields.io/badge/Portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-</picture></a>
-<a href="https://www.linkedin.com/in/william-cruz-hernandez-7942a6187" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-f97316?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik05IDNoNmEyIDIgMCAwIDEgMiAydjFoM2EyIDIgMCAwIDEgMiAydjRIMlY4YTIgMiAwIDAgMSAyLTJoM1Y1YTIgMiAwIDAgMSAyLTJ6bTAgM2g2VjVIOXYxek0yIDE0aDh2Mmg0di0yaDh2NWEyIDIgMCAwIDEtMiAySDRhMiAyIDAgMCAxLTItMnYtNXoiLz48L3N2Zz4%3D">
-  <img src="https://img.shields.io/badge/LinkedIn-0d9668?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik05IDNoNmEyIDIgMCAwIDEgMiAydjFoM2EyIDIgMCAwIDEgMiAydjRIMlY4YTIgMiAwIDAgMSAyLTJoM1Y1YTIgMiAwIDAgMSAyLTJ6bTAgM2g2VjVIOXYxek0yIDE0aDh2Mmg0di0yaDh2NWEyIDIgMCAwIDEtMiAySDRhMiAyIDAgMCAxLTItMnYtNXoiLz48L3N2Zz4%3D" alt="LinkedIn">
-</picture></a>
-<a href="mailto:wcruzhernandez59@gmail.com" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-e11d48?style=for-the-badge&logo=gmail&logoColor=white">
-  <img src="https://img.shields.io/badge/Email-2563eb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</picture></a>
-<a href="https://www.instagram.com/amonwill7/" target="_blank"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Instagram-f97316?style=for-the-badge&logo=instagram&logoColor=white">
-  <img src="https://img.shields.io/badge/Instagram-0d9668?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-</picture></a>
+<a href="https://amonwillportafolio.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/portfolio-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/portfolio-light.svg" alt="Portfolio" width="170"></picture></a>
+<a href="https://www.linkedin.com/in/william-cruz-hernandez-7942a6187"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/linkedin-light.svg" alt="LinkedIn" width="170"></picture></a>
+<a href="mailto:wcruzhernandez59@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/email-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/email-light.svg" alt="Email" width="170"></picture></a>
+<a href="https://www.instagram.com/amonwill7/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/instagram-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/instagram-light.svg" alt="Instagram" width="170"></picture></a>
 </p>
 
 <br>
@@ -59,70 +47,16 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 <p align="center"><sub><b>─── STACK ───</b></sub></p>
 <h2 align="center">Technologies</h2>
 
-<table align="center">
-<tr>
-<td align="center" width="50%"><b>📊 Data &amp; Analytics</b><br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Pandas-f97316?style=flat-square&logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-0d9668?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Power%20BI-f97316?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDIwVjEwaDN2MTBINHptNi41IDBWNGgzdjE2aC0zek0xNyAyMHYtN2gzdjdoLTN6Ii8%2BPC9zdmc%2B">
-  <img src="https://img.shields.io/badge/Power%20BI-0d9668?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik00IDIwVjEwaDN2MTBINHptNi41IDBWNGgzdjE2aC0zek0xNyAyMHYtN2gzdjdoLTN6Ii8%2BPC9zdmc%2B" alt="Power BI">
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Excel-f97316?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDRoMTh2MTZIM1Y0em0yIDJ2M2g1VjZINXptNyAwdjNoN1Y2aC03em0tNyA1djNoNXYtM0g1em03IDB2M2g3di0zaC03em0tNyA1djJoNXYtMkg1em03IDB2Mmg3di0yaC03eiIvPjwvc3ZnPg%3D%3D">
-  <img src="https://img.shields.io/badge/Excel-0d9668?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0zIDRoMTh2MTZIM1Y0em0yIDJ2M2g1VjZINXptNyAwdjNoN1Y2aC03em0tNyA1djNoNXYtM0g1em03IDB2M2g3di0zaC03em0tNyA1djJoNXYtMkg1em03IDB2Mmg3di0yaC03eiIvPjwvc3ZnPg%3D%3D" alt="Excel">
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Tableau-f97316?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAzLjFWMTNoOS45QTkgOSAwIDEgMSAxMSAzLjF6bTItLjFBOSA5IDAgMCAxIDIxIDExaC04VjN6Ii8%2BPC9zdmc%2B">
-  <img src="https://img.shields.io/badge/Tableau-0d9668?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMSAzLjFWMTNoOS45QTkgOSAwIDEgMSAxMSAzLjF6bTItLjFBOSA5IDAgMCAxIDIxIDExaC04VjN6Ii8%2BPC9zdmc%2B" alt="Tableau">
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/R-f97316?style=flat-square&logo=r&logoColor=white">
-  <img src="https://img.shields.io/badge/R-0d9668?style=flat-square&logo=r&logoColor=white" alt="R">
-</picture> <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/TensorFlow-f97316?style=flat-square&logo=tensorflow&logoColor=white">
-  <img src="https://img.shields.io/badge/TensorFlow-0d9668?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow">
-</picture>
-</td>
-<td align="center" width="50%"><b>🗄️ Databases</b><br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Cfirebase%2Cmysql&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=postgres%2Cfirebase%2Cmysql&theme=light&perline=10" alt="PostgreSQL, Firebase, MySQL">
-</picture><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/SQL%20Server-f97316?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAzYy00LjQgMC04IDEuMy04IDN2MTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y2YzAtMS43LTMuNi0zLTgtM3ptMCAyYzMuOSAwIDYgMS4xIDYgMXMtMi4xIDEuNS02IDEuNVM2IDYuNiA2IDZzMi4xLTEgNi0xem02IDEzYzAgLjUtMi4xIDEuNS02IDEuNVM2IDE4LjUgNiAxOHYtMi4zYzEuNS44IDMuNyAxLjMgNiAxLjNzNC41LS41IDYtMS4zVjE4em0wLTVjMCAuNS0yLjEgMS41LTYgMS41UzYgMTMuNSA2IDEzdi0yLjNjMS41LjggMy43IDEuMyA2IDEuM3M0LjUtLjUgNi0xLjNWMTN6Ii8%2BPC9zdmc%2B">
-  <img src="https://img.shields.io/badge/SQL%20Server-0d9668?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAzYy00LjQgMC04IDEuMy04IDN2MTJjMCAxLjcgMy42IDMgOCAzczgtMS4zIDgtM1Y2YzAtMS43LTMuNi0zLTgtM3ptMCAyYzMuOSAwIDYgMS4xIDYgMXMtMi4xIDEuNS02IDEuNVM2IDYuNiA2IDZzMi4xLTEgNi0xem02IDEzYzAgLjUtMi4xIDEuNS02IDEuNVM2IDE4LjUgNiAxOHYtMi4zYzEuNS44IDMuNyAxLjMgNiAxLjNzNC41LS41IDYtMS4zVjE4em0wLTVjMCAuNS0yLjEgMS41LTYgMS41UzYgMTMuNSA2IDEzdi0yLjNjMS41LjggMy43IDEuMyA2IDEuM3M0LjUtLjUgNi0xLjNWMTN6Ii8%2BPC9zdmc%2B" alt="SQL Server">
-</picture>
-</td>
-</tr>
-<tr>
-<td align="center"><b>💻 Languages</b><br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Ccpp%2Ccs%2Cjava%2Ckotlin%2Cphp%2Cjs&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=py%2Ccpp%2Ccs%2Cjava%2Ckotlin%2Cphp%2Cjs&theme=light&perline=10" alt="Python, C++, C#, Java, Kotlin, PHP, JavaScript">
-</picture>
-</td>
-<td align="center"><b>🧩 Frameworks</b><br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue%2Claravel%2Cflutter%2Cdotnet%2Castro&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=vue%2Claravel%2Cflutter%2Cdotnet%2Castro&theme=light&perline=10" alt="Vue, Laravel, Flutter, .NET, Astro">
-</picture>
-</td>
-</tr>
-<tr>
-<td align="center" colspan="2"><b>🔧 Tools</b><br><br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Candroidstudio%2Caws&theme=dark&perline=10">
-  <img src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Candroidstudio%2Caws&theme=light&perline=10" alt="Git, GitHub, VS Code, Android Studio, AWS">
-</picture>
-</td>
-</tr>
-</table>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/stack-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/stack-light.svg" alt="Technologies: Pandas, Power BI, Excel, Tableau, R, TensorFlow, PostgreSQL, Firebase, MySQL, SQL Server, Python, C++, C#, Java, Kotlin, PHP, JavaScript, Vue, Laravel, Flutter, .NET, Astro, Git, GitHub, VS Code, Android Studio, AWS" width="100%"></picture>
+</p>
 
 <br>
 
 <p align="center"><sub><b>─── WORK ───</b></sub></p>
 <h2 align="center">Featured Projects</h2>
 
-<!-- Tarjetas de proyecto: imágenes SVG en assets/projects/ (versión clara y oscura). -->
+<!-- Tarjetas, panel de tecnologías, certificaciones y botones: SVG en assets/ (versión clara y oscura). -->
 <p align="center">
 <a href="https://github.com/Amonwill/irrigation-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/smart-irrigation-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/smart-irrigation-light.svg" alt="Smart Irrigation: Detects plant diseases with TensorFlow Lite and automates irrigation from sensor data, with an Android app talking to an ESP32." width="49%"></picture></a>
 <a href="https://github.com/Amonwill/Sistema_Distribuido_Tienda"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/distributed-store-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/projects/distributed-store-light.svg" alt="Distributed Store: Distributed system that manages a store's operations across multiple networked nodes." width="49%"></picture></a>
@@ -133,10 +67,7 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 </p>
 
 <p align="center">
-  <a href="https://amonwillportafolio.netlify.app"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/See%20all%20projects%20on%20my%20portfolio-e11d48?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img src="https://img.shields.io/badge/See%20all%20projects%20on%20my%20portfolio-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white" alt="See all projects on my portfolio">
-</picture></a>
+<a href="https://amonwillportafolio.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/all-projects-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/buttons/all-projects-light.svg" alt="See all projects on my portfolio" width="240"></picture></a>
 </p>
 
 <br>
@@ -145,21 +76,8 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 <h2 align="center">Certifications</h2>
 
 <p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/IBM%20SkillsBuild%20%C2%B7%2010%20badges-e11d48?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik03IDJoNGwxIDMgMS0zaDRsLTMgNy4yQTYgNiAwIDEgMSA5LjkgOS4yTDcgMnptNSA5YTQgNCAwIDEgMCAwIDggNCA0IDAgMCAwIDAtOHptMCAxLjYgMSAyLjEgMi4zLjMtMS43IDEuNi40IDIuMy0yLTEuMS0yIDEuMS40LTIuMy0xLjctMS42IDIuMy0uMyAxLTIuMXoiLz48L3N2Zz4%3D">
-  <img src="https://img.shields.io/badge/IBM%20SkillsBuild%20%C2%B7%2010%20badges-2563eb?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik03IDJoNGwxIDMgMS0zaDRsLTMgNy4yQTYgNiAwIDEgMSA5LjkgOS4yTDcgMnptNSA5YTQgNCAwIDEgMCAwIDggNCA0IDAgMCAwIDAtOHptMCAxLjYgMSAyLjEgMi4zLjMtMS43IDEuNi40IDIuMy0yLTEuMS0yIDEuMS40LTIuMy0xLjctMS42IDIuMy0uMyAxLTIuMXoiLz48L3N2Zz4%3D" alt="IBM SkillsBuild badges">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/AWS%20Cloud%20Practitioner%20%C2%B7%20in%20progress-f97316?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik03IDE5YTUgNSAwIDAgMS0uNi0xMEE2LjUgNi41IDAgMCAxIDE4LjggMTAgNC41IDQuNSAwIDAgMSAxOCAxOUg3eiIvPjwvc3ZnPg%3D%3D">
-  <img src="https://img.shields.io/badge/AWS%20Cloud%20Practitioner%20%C2%B7%20in%20progress-0d9668?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik03IDE5YTUgNSAwIDAgMS0uNi0xMEE2LjUgNi41IDAgMCAxIDE4LjggMTAgNC41IDQuNSAwIDAgMSAxOCAxOUg3eiIvPjwvc3ZnPg%3D%3D" alt="AWS Cloud Practitioner in progress">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Google%20Data%20Analytics%20%C2%B7%20next-3a1515?style=for-the-badge&logo=google&logoColor=facc15">
-  <img src="https://img.shields.io/badge/Google%20Data%20Analytics%20%C2%B7%20next-e6f0f4?style=for-the-badge&logo=google&logoColor=2563eb" alt="Google Data Analytics next">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-light.svg" alt="Certifications: IBM SkillsBuild, 10 badges earned (Data Analytics, Data Visualization, Statistics, AI Fundamentals, Essential Skills); AWS Cloud Practitioner Essentials, in progress; Google Data Analytics Professional Certificate, up next" width="100%"></picture>
 </p>
-
-<p align="center"><sub>Data Analytics · Data Visualization · Statistics · AI Fundamentals · Essential Skills</sub></p>
 
 <br>
 

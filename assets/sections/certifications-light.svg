@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-label="Certifications: IBM SkillsBuild (10 badges earned), AWS Cloud Practitioner (in progress), Google Data Analytics (up next)">
+  <title>Certifications</title>
+  <defs>
+    <linearGradient id="clb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563eb"/><stop offset="1" stop-color="#0d9668"/></linearGradient>
+    <linearGradient id="clbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef4f4"/></linearGradient>
+    <radialGradient id="clglow" cx="0.1" cy="0.05" r="0.9"><stop offset="0" stop-color="#2563eb" stop-opacity="0.18"/><stop offset="0.6" stop-color="#2563eb" stop-opacity="0"/></radialGradient>
+    <filter id="clsoft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .h { font-size: 16px; font-weight: 800; fill: #0d9668; }
+    .lbl { font-size: 11px; font-weight: 600; fill: #5b7383; }
+    .desc { font-size: 13px; fill: #3c5464; }
+    .sub { font-size: 12px; font-weight: 600; fill: #5b7383; }
+    .tag { font-size: 10px; font-weight: 800; fill: #ffffff; letter-spacing: .8px; }
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .3 } 50% { opacity: .75 } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect class="pulse" x="8.0" y="8" width="312.0" height="214" rx="18" fill="none" stroke="url(#clb)" stroke-width="5" filter="url(#clsoft)"/><rect x="6.0" y="6" width="316.0" height="218" rx="16" fill="url(#clbg)" stroke="url(#clb)" stroke-width="1.5"/><rect x="6.0" y="6" width="316.0" height="218" rx="16" fill="url(#clglow)"/>
+  <rect x="28.0" y="28" width="44" height="44" rx="12" fill="url(#clb)"/>
+  <g transform="translate(38.0,38)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h3l1 3 1-3h3l-2.5 6"/><circle cx="12" cy="15" r="5.5"/><path d="m12 12.3.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z"/></g>
+  <text x="84.0" y="47" class="h">IBM SkillsBuild</text><text x="84.0" y="66" class="sub">Data Analytics &amp; AI track</text>
+  <rect x="28.0" y="90" width="147.2" height="22" rx="11" fill="url(#clb)"/><text x="101.6" y="105" text-anchor="middle" class="tag">EARNED · 10 BADGES</text>
+  <text y="142" class="desc"><tspan x="28.0" dy="0">Data Analytics, Data Visualization,</tspan><tspan x="28.0" dy="19">Statistics, AI Fundamentals and Essential</tspan><tspan x="28.0" dy="19">Skills.</tspan></text>
+  <rect class="pulse" x="344.0" y="8" width="312.0" height="214" rx="18" fill="none" stroke="url(#clb)" stroke-width="5" filter="url(#clsoft)"/><rect x="342.0" y="6" width="316.0" height="218" rx="16" fill="url(#clbg)" stroke="url(#clb)" stroke-width="1.5"/><rect x="342.0" y="6" width="316.0" height="218" rx="16" fill="url(#clglow)"/>
+  <rect x="364.0" y="28" width="44" height="44" rx="12" fill="url(#clb)"/>
+  <g transform="translate(374.0,38)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 9.5 4 4 0 0 1 17.5 18z"/></g>
+  <text x="420.0" y="47" class="h">AWS Cloud Practitioner</text><text x="420.0" y="66" class="sub">Essentials certification</text>
+  <rect x="364.0" y="90" width="101.2" height="22" rx="11" fill="url(#clb)"/><text x="414.6" y="105" text-anchor="middle" class="tag">IN PROGRESS</text>
+  <text y="142" class="desc"><tspan x="364.0" dy="0">Cloud concepts, core AWS services,</tspan><tspan x="364.0" dy="19">security and pricing.</tspan></text>
+  <rect class="pulse" x="680.0" y="8" width="312.0" height="214" rx="18" fill="none" stroke="url(#clb)" stroke-width="5" filter="url(#clsoft)"/><rect x="678.0" y="6" width="316.0" height="218" rx="16" fill="url(#clbg)" stroke="url(#clb)" stroke-width="1.5"/><rect x="678.0" y="6" width="316.0" height="218" rx="16" fill="url(#clglow)"/>
+  <rect x="700.0" y="28" width="44" height="44" rx="12" fill="url(#clb)"/>
+  <g transform="translate(710.0,38)" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19 9 13l4 3 7-9"/><path d="M15 7h5v5"/></g>
+  <text x="756.0" y="47" class="h">Google Data Analytics</text><text x="756.0" y="66" class="sub">Professional Certificate</text>
+  <rect x="700.0" y="90" width="72.9" height="22" rx="11" fill="url(#clb)"/><text x="736.4" y="105" text-anchor="middle" class="tag">UP NEXT</text>
+  <text y="142" class="desc"><tspan x="700.0" dy="0">Data cleaning, analysis and visualization</tspan><tspan x="700.0" dy="19">with spreadsheets, SQL, R and Tableau.</tspan></text>
+</svg>
