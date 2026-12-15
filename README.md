@@ -76,7 +76,7 @@ I'm a **Computer Engineering student at ESIME Culhuacán (IPN)** on my way to be
 <h2 align="center">Certifications</h2>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-dark.svg"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-light.svg" alt="Certifications: IBM SkillsBuild Data Analytics Certificate, AWS Cloud Practitioner Essentials, and 19 courses from IBM SkillsBuild and Udemy. In progress: IBM SkillsBuild AI, Business Analyst and Cybersecurity certificates, and Software Engineering for Web Developers" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-dark.svg?v=2"><img src="https://raw.githubusercontent.com/Amonwill/Amonwill/main/assets/sections/certifications-light.svg?v=2" alt="Certifications: IBM SkillsBuild Data Analytics Certificate, AWS Cloud Practitioner Essentials, and 19 courses from IBM SkillsBuild and Udemy. In progress: IBM SkillsBuild AI, Business Analyst and Cybersecurity certificates, and Software Engineering for Web Developers" width="100%"></picture>
 </p>
 
 <br>
